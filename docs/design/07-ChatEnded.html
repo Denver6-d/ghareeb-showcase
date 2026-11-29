@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نهاية المحادثة</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E1014}
+a{color:#5BD6C2}a:hover{color:#8FE6D8}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;padding:24px 24px 32px;background:#0E1014;color:#EDEFF3;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;direction:rtl;display:flex;flex-direction:column;align-items:center">
+<div style="margin-top:88px;width:88px;height:88px;border-radius:50%;background:#171A21;border:1px solid #2A2F3A;display:flex;align-items:center;justify-content:center">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#A3ABB9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/><path d="M9 10h6"/></svg>
+</div>
+<h1 style="margin:24px 0 0;font-size:26px;line-height:1.4;font-weight:700;text-align:center">انتهت المحادثة</h1>
+<p style="margin:6px 0 0;font-size:15px;line-height:1.7;color:#A3ABB9;text-align:center">غادرت المستمعة المحادثة.</p>
+<div style="align-self:stretch;margin-top:32px;padding:20px;border-radius:20px;background:#171A21;border:1px solid #2A2F3A;display:flex;flex-direction:column;align-items:center;gap:12px">
+<div style="font-size:16px;font-weight:600;text-align:center">هل ساعدتك هذه المحادثة؟</div>
+<button type="button" style="display:flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:999px;border:1.5px solid #5BD6C2;background:#12211F;color:#5BD6C2;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>شكرًا للمستمعة</button>
+<div style="font-size:13px;line-height:1.6;color:#A3ABB9;text-align:center">يُضاف شكرك إلى وسامها، دون أن يعرف أحد من أنت.</div>
+</div>
+<div style="margin-top:20px;display:flex;align-items:center;gap:8px;font-size:13px;color:#A3ABB9">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+<span>حُفظت المحادثة على هاتفك فقط</span>
+</div>
+<div style="flex:1"></div>
+<a href="Home.dc.html" style="align-self:stretch;display:flex;align-items:center;justify-content:center;height:54px;border-radius:16px;background:#5BD6C2;color:#0B1F1C;font-size:17px;font-weight:600;text-decoration:none">محادثة جديدة</a>
+<a href="#report" style="margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px;height:46px;font-size:15px;color:#F2877A;text-decoration:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>الإبلاغ عن هذه المحادثة</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Flutter gen-l10n. Arabic is the source language; English mirrors every key.
+arb-dir: lib/l10n
+template-arb-file: app_ar.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false

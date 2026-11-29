@@ -1,0 +1,38 @@
+# Render Blueprint: the relay server (server/) as a free web service in Frankfurt.
+# The database is not here: it is a Neon project (Postgres 18, Frankfurt), reached through
+# DATABASE_URL. See README.md, section "Deploying".
+#
+# SECRETS: the three variables marked `sync: false` have no value in this file, on purpose.
+# Render asks for them in the dashboard when the Blueprint is first applied. Never write
+# their values here.
+
+services:
+  - type: web
+    name: ghareeb-server
+    runtime: node
+    plan: free
+    region: frankfurt
+    rootDir: server
+    # --include=dev: with NODE_ENV=production npm would skip TypeScript, which the build needs.
+    # After the build the development packages are removed again; the server does not use them.
+    buildCommand: npm ci --include=dev && npm run build && npm prune --omit=dev
+    # Plain node on the compiled JavaScript (not `npm start`), so SIGTERM reaches the server
+    # directly and it can close sockets and database connections before it exits.
+    startCommand: node dist/index.js
+    healthCheckPath: /healthz
+    envVars:
+      # Same version as server/.node-version and "engines" in server/package.json.
+      - key: NODE_VERSION
+        value: 26.13.1
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "true"
+      - key: MODERATION_TIMEOUT_MS
+        value: "3000"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false

@@ -1,0 +1,411 @@
+{
+  "@@locale": "ar",
+  "appName": "غريب",
+  "@appName": {
+    "description": "The app name."
+  },
+  "tagline": "احكِ مع شخص لا يعرفك، ولا تعرفه.",
+  "featureNoNames": "بلا أسماء، بلا صور، بلا أصدقاء",
+  "featureOnDevice": "محادثاتك تُحفظ على هاتفك فقط",
+  "featureAdults": "للبالغين فقط (18 سنة فأكثر)",
+  "rulesTitle": "قواعد المحادثة",
+  "rulesBody": "احترم الطرف الآخر مهما اختلفت معه.\nلا تشارك اسمك أو رقمك أو مكانك.\nالإساءة تؤدي إلى الحظر مباشرة.",
+  "consent": "عمري 18 سنة أو أكثر، وأوافق على قواعد المحادثة",
+  "start": "ابدأ",
+  "back": "رجوع",
+  "genderTitle": "كيف تحب أن تظهر؟",
+  "genderSubtitle": "يرى الطرف الآخر علامة صغيرة فقط بجانب المحادثة.",
+  "genderMale": "ذكر",
+  "genderFemale": "أنثى",
+  "genderUnspecified": "أفضّل ألّا أحدد",
+  "genderWhy": "نسأل عن هذا لسبب واحد: ميزة «نفس الجنس فقط». لن نطلب منك أي معلومة أخرى عن نفسك.",
+  "continueLabel": "متابعة",
+  "skip": "تخطَّ الآن",
+  "readyTitle": "كل شيء جاهز",
+  "readySubtitle": "لا أحد هنا يعرف من أنت. تذكّر هذه القواعد قبل أول محادثة.",
+  "readyRuleRespect": "احترم الطرف الآخر مهما اختلفت معه",
+  "readyEnter": "ادخل إلى غريب",
+  "homeTitle": "مع من تحب أن تتكلم؟",
+  "homeSubtitle": "اختر نوع المحادثة، ونجد لك غريبًا مناسبًا.",
+  "connecting": "جارٍ الاتصال…",
+  "chooseRole": "اختر دورك في هذه المحادثة",
+  "sameGenderOnly": "نفس الجنس فقط",
+  "sameGenderHintDisabled": "يحتاج أن تكون قد حددت جنسك",
+  "sameGenderHintEnabled": "نطابقك مع شخص من نفس جنسك",
+  "cancel": "إلغاء",
+  "waitingSubtitle": "ابقَ في هذه الشاشة، وستبدأ المحادثة فور العثور على شخص.",
+  "waitingOffline": "جارٍ الاتصال بالخادم… سنبدأ البحث فور الاتصال.",
+  "beforeYouStart": "قبل أن تبدأ",
+  "tipNoPersonalInfo": "لا تشارك اسمك أو رقمك أو مكانك",
+  "tipCanEnd": "يمكنك إنهاء المحادثة في أي لحظة",
+  "cancelSearch": "إلغاء البحث",
+  "end": "إنهاء",
+  "messageHint": "اكتب رسالتك…",
+  "messageLabel": "رسالتك",
+  "send": "إرسال",
+  "endDialogTitle": "إنهاء المحادثة؟",
+  "endDialogBody": "لن تستطيع العودة إلى هذه المحادثة بعد إنهائها.",
+  "myConnectionLost": "انقطع اتصالك، نحاول إعادة الاتصال…",
+  "partnerAway": "انقطع اتصال الطرف الآخر، ننتظره…",
+  "partnerBack": "عاد الطرف الآخر",
+  "chatEndedTitle": "انتهت المحادثة",
+  "newChat": "محادثة جديدة",
+  "thanksQuestion": "هل ساعدتك هذه المحادثة؟",
+  "thanksSent": "وصل شكرك",
+  "youWereThanked": "وصلك شكر من الطرف الآخر. شكرًا لأنك كنت هنا.",
+  "moreOptions": "إبلاغ أو حظر",
+  "reportThisChat": "الإبلاغ عن هذه المحادثة",
+  "blockThisPerson": "حظر هذا الشخص",
+  "reportTitle": "الإبلاغ عن المحادثة",
+  "reportOptionSubtitle": "يُرسل للمراجعة وتنتهي المحادثة",
+  "blockOptionSubtitle": "لن تلتقيا مرة أخرى",
+  "reportSubtitle": "ما سبب البلاغ؟",
+  "reportNotice": "سيُرسل نص هذه المحادثة للمراجعة، وستنتهي المحادثة، ولن تُطابَق مع هذا الشخص مرة أخرى.",
+  "reportSend": "إرسال البلاغ",
+  "reportReceivedTitle": "وصلنا بلاغك",
+  "reportReceivedBody": "شكرًا لك. سنراجع البلاغ، ولن تلتقي بهذا الشخص مرة أخرى.",
+  "blockDialogTitle": "حظر هذا الشخص؟",
+  "blockDialogBodyInChat": "لن تلتقيا مرة أخرى. ستنتهي المحادثة، ولن يعرف الطرف الآخر أنك حظرته.",
+  "blockDialogBodyAfterChat": "لن تلتقيا مرة أخرى. لن يعرف الطرف الآخر أنك حظرته.",
+  "blockConfirm": "حظر",
+  "blockedTitle": "تم الحظر",
+  "blockedBody": "لن تلتقيا مرة أخرى.",
+  "suspendedTitle": "حسابك متوقف مؤقتًا",
+  "suspendedBody": "وصلتنا بلاغات تخص هذا الحساب، فأوقفناه مؤقتًا إلى أن نراجعها.",
+  "suspendedNote": "لا يمكن بدء محادثات جديدة خلال المراجعة. إذا تبيّن أن الإيقاف غير صحيح فسيعود حسابك كما كان.",
+  "helpTitle": "يبدو أنك تمر بوقت صعب",
+  "helpBody": "لست وحدك، ومن حقك أن تجد دعمًا حقيقيًا. التحدث الآن مع شخص مختص قد يساعدك أكثر من أي غريب.",
+  "helpCall": "اتصل بجهة مساعدة الآن",
+  "helpNoNumber": "إذا كنت في خطر الآن، اتصل بخدمات الطوارئ في بلدك أو تواصل مع شخص تثق به.",
+  "helpBack": "العودة إلى المحادثة",
+  "helpPrivate": "هذه الرسالة تظهر لك وحدك، ولا يراها الطرف الآخر.",
+  "navHome": "الرئيسية",
+  "navChats": "المحادثات",
+  "historyTitle": "محادثاتك",
+  "deleteAll": "حذف الكل",
+  "historyPrivacy": "محفوظة على هذا الهاتف فقط، ولا نملك نسخة منها.",
+  "saveHistoryToggle": "حفظ المحادثات على هذا الهاتف",
+  "saveHistoryOn": "تُحفظ المحادثات الجديدة مشفّرة على هذا الهاتف.",
+  "saveHistoryOff": "لن تُحفظ المحادثات الجديدة.",
+  "historyEmpty": "لا توجد محادثات بعد. محادثاتك القادمة ستظهر هنا.",
+  "historyEmptyOff": "حفظ المحادثات متوقف، فلن تظهر هنا محادثات جديدة.",
+  "historyNoMessages": "لا توجد رسائل",
+  "historyDelete": "حذف",
+  "historyDeleteChat": "حذف المحادثة",
+  "deleteChatTitle": "حذف هذه المحادثة؟",
+  "deleteChatBody": "ستُحذف من هذا الهاتف، ولا يمكن استرجاعها.",
+  "deleteAllTitle": "حذف كل المحادثات؟",
+  "deleteAllBody": "ستُحذف كل المحادثات المحفوظة من هذا الهاتف، ولا يمكن استرجاعها.",
+  "stopSavingTitle": "إيقاف حفظ المحادثات؟",
+  "stopSavingBody": "لن تُحفظ المحادثات الجديدة. هل تريد أيضًا حذف المحادثات المحفوظة؟",
+  "stopSavingAndDelete": "إيقاف وحذف الكل",
+  "stopSavingOnly": "إيقاف فقط",
+  "savedOnDevice": "حُفظت المحادثة على هاتفك فقط",
+  "unknownError": "حدث خطأ غير متوقع. حاول مرة أخرى.",
+  "onlineNow": "المتصلون الآن: {count}",
+  "@onlineNow": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "kindVenting": "فضفضة",
+  "kindOpinion": "رأي",
+  "kindBoredom": "ملل",
+  "kindAdvice": "نصيحة",
+  "kindVentingDescription": "احكِ ما في قلبك لمستمع",
+  "kindOpinionDescription": "اعرض فكرتك واسمع رأيًا صريحًا",
+  "kindBoredomDescription": "دردشة عفوية مع أي شخص",
+  "kindAdviceDescription": "اطلب نصيحة في موضوع يشغلك",
+  "roleVentingVenter": "أريد أن أفضفض",
+  "roleVentingListener": "سأكون المستمع",
+  "roleOpinionSeeker": "أريد رأيًا",
+  "roleOpinionGiver": "سأعطي رأيي",
+  "roleAdviceSeeker": "أريد نصيحة",
+  "roleAdviceGiver": "سأقدّم نصيحة",
+  "roleVentingVenterDescription": "أحكي، وشخص آخر يسمعني",
+  "roleVentingListenerDescription": "أسمع وأساند دون أن أحكم",
+  "roleOpinionSeekerDescription": "أعرض فكرتي وأسمع رأيًا صريحًا",
+  "roleOpinionGiverDescription": "أسمع الفكرة وأقول رأيي بصراحة",
+  "roleAdviceSeekerDescription": "أحكي موضوعي وأسمع نصيحة",
+  "roleAdviceGiverDescription": "أسمع الموضوع وأنصح بما أعرف",
+  "searchVentingVenter": "ابحث عن مستمع",
+  "searchVentingListener": "ابحث عن من يفضفض",
+  "searchOpinionSeeker": "ابحث عن صاحب رأي",
+  "searchOpinionGiver": "ابحث عن من يطلب رأيًا",
+  "searchAdviceSeeker": "ابحث عن ناصح",
+  "searchAdviceGiver": "ابحث عن من يطلب نصيحة",
+  "waitingVentingVenter": "نبحث لك عن مستمع…",
+  "waitingVentingListener": "نبحث لك عن من يفضفض…",
+  "waitingOpinionSeeker": "نبحث لك عن صاحب رأي…",
+  "waitingOpinionGiver": "نبحث لك عن من يطلب رأيًا…",
+  "waitingAdviceSeeker": "نبحث لك عن ناصح…",
+  "waitingAdviceGiver": "نبحث لك عن من يطلب نصيحة…",
+  "waitingBoredom": "نبحث لك عن غريب…",
+  "partnerListener": "{gender, select, female{مستمعة} other{مستمع}}",
+  "@partnerListener": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "partnerVenter": "{gender, select, female{صاحبة المشكلة} other{صاحب المشكلة}}",
+  "@partnerVenter": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "partnerOpinionGiver": "{gender, select, female{صاحبة رأي} other{صاحب رأي}}",
+  "@partnerOpinionGiver": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "partnerOpinionSeeker": "{gender, select, female{تطلب رأيًا} other{يطلب رأيًا}}",
+  "@partnerOpinionSeeker": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "partnerAdviceGiver": "{gender, select, female{ناصحة} other{ناصح}}",
+  "@partnerAdviceGiver": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "partnerAdviceSeeker": "{gender, select, female{تطلب نصيحة} other{يطلب نصيحة}}",
+  "@partnerAdviceSeeker": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "partnerStranger": "{gender, select, female{غريبة} other{غريب}}",
+  "@partnerStranger": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "helpedPeople": "{gender, select, female{{count, plural, =1{ساعدت شخصًا واحدًا} =2{ساعدت شخصين} few{ساعدت {count} أشخاص} many{ساعدت {count} شخصًا} other{ساعدت {count} شخص}}} other{{count, plural, =1{ساعد شخصًا واحدًا} =2{ساعد شخصين} few{ساعد {count} أشخاص} many{ساعد {count} شخصًا} other{ساعد {count} شخص}}}}",
+  "@helpedPeople": {
+    "description": "The badge under a helper: how many people thanked them.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "secondsLeft": "{seconds} ث",
+  "@secondsLeft": {
+    "description": "The live countdown while the partner is away.",
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "endYouEnded": "أنهيت المحادثة.",
+  "endPartnerEnded": "غادر الطرف الآخر المحادثة.",
+  "endPartnerDisconnected": "انقطع اتصال الطرف الآخر ولم يعد.",
+  "endReconnectTimeout": "انقطع اتصالك أكثر من 30 ثانية، فانتهت المحادثة.",
+  "endConnectionLost": "انقطع اتصالك بالخادم.",
+  "thankListener": "{gender, select, female{شكرًا للمستمعة} other{شكرًا للمستمع}}",
+  "@thankListener": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "thankOpinionGiver": "{gender, select, female{شكرًا لصاحبة الرأي} other{شكرًا لصاحب الرأي}}",
+  "@thankOpinionGiver": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "thankAdviceGiver": "{gender, select, female{شكرًا للناصحة} other{شكرًا للناصح}}",
+  "@thankAdviceGiver": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "thankBoredom": "شكرًا",
+  "reasonHarassment": "إساءة أو تحرش",
+  "reasonSexual": "محتوى جنسي",
+  "reasonHate": "كراهية أو تمييز",
+  "reasonSpam": "إزعاج أو إعلانات",
+  "reasonPersonalInfo": "طلب أو نشر معلومات شخصية",
+  "reasonMinor": "يبدو أنه دون 18 سنة",
+  "reasonOther": "سبب آخر",
+  "historyRoleVenter": "{gender, select, female{كنت صاحبة المشكلة} other{كنت صاحب المشكلة}}",
+  "@historyRoleVenter": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "historyRoleListener": "{gender, select, female{كنت المستمعة} other{كنت المستمع}}",
+  "@historyRoleListener": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "historyRoleOpinionSeeker": "طلبت رأيًا",
+  "historyRoleOpinionGiver": "قدّمت رأيي",
+  "historyRoleAdviceSeeker": "طلبت نصيحة",
+  "historyRoleAdviceGiver": "قدّمت نصيحة",
+  "historyRoleBoredom": "دردشة",
+  "today": "اليوم",
+  "yesterday": "أمس",
+  "weekday1": "الاثنين",
+  "weekday2": "الثلاثاء",
+  "weekday3": "الأربعاء",
+  "weekday4": "الخميس",
+  "weekday5": "الجمعة",
+  "weekday6": "السبت",
+  "weekday7": "الأحد",
+  "month1": "يناير",
+  "month2": "فبراير",
+  "month3": "مارس",
+  "month4": "أبريل",
+  "month5": "مايو",
+  "month6": "يونيو",
+  "month7": "يوليو",
+  "month8": "أغسطس",
+  "month9": "سبتمبر",
+  "month10": "أكتوبر",
+  "month11": "نوفمبر",
+  "month12": "ديسمبر",
+  "dayMonth": "{day} {month}",
+  "@dayMonth": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "dayMonthYear": "{day} {month} {year}",
+  "@dayMonthYear": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "clockTime": "{time} {period}",
+  "@clockTime": {
+    "description": "A message time: \"10:30\" and the AM/PM word.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "timeAm": "ص",
+  "@timeAm": {
+    "description": "Before noon, after a 12-hour time."
+  },
+  "timePm": "م",
+  "@timePm": {
+    "description": "After noon, after a 12-hour time."
+  },
+  "otherLanguage": "English",
+  "@otherLanguage": {
+    "description": "The language switch: the name of the OTHER language, written in that language."
+  },
+  "errorNotAuthenticated": "تعذّر التحقق من حسابك. نعيد الاتصال…",
+  "errorAuthTimeout": "تأخّر الاتصال بالخادم. نعيد المحاولة…",
+  "errorReplaced": "فُتح حسابك من اتصال آخر، فأُغلق هذا الاتصال.",
+  "errorAlreadyAuthenticated": "أنت متصل بالفعل.",
+  "errorInvalidRequest": "حدث خطأ في إرسال الطلب. حاول مرة أخرى.",
+  "errorInvalidRole": "هذا الدور لا يناسب نوع المحادثة.",
+  "errorGenderRequired": "حدّد جنسك أولًا لتستخدم «نفس الجنس فقط».",
+  "errorAlreadyInQueue": "أنت في قائمة الانتظار بالفعل.",
+  "errorAlreadyInChat": "أنت في محادثة بالفعل.",
+  "errorNotInChat": "هذه المحادثة انتهت.",
+  "errorPartnerAway": "الطرف الآخر غير متصل الآن. لم تُرسل الرسالة.",
+  "errorTextEmpty": "اكتب رسالة أولًا.",
+  "errorTextTooLong": "الرسالة طويلة جدًا. الحد 1000 حرف.",
+  "errorLinksNotAllowed": "الروابط غير مسموحة في المحادثة.",
+  "errorRateLimited": "أنت ترسل بسرعة. انتظر لحظة ثم حاول.",
+  "errorMessageBlocked": "لم تُرسل الرسالة لأنها تخالف قواعد المحادثة.",
+  "errorPersonalInfoNotAllowed": "لا يمكن مشاركة الأرقام أو الحسابات أو الإيميلات، حفاظًا على الخصوصية.",
+  "errorThanksNotAllowed": "الشكر متاح لمن طلب المساعدة فقط.",
+  "errorAlreadyThanked": "سبق أن شكرت الطرف الآخر على هذه المحادثة.",
+  "errorThanksExpired": "انتهت مهلة الشكر لهذه المحادثة.",
+  "errorAlreadyReported": "سبق أن أبلغت عن هذه المحادثة.",
+  "errorReportExpired": "انتهت مهلة الإبلاغ عن هذه المحادثة.",
+  "errorBlockExpired": "انتهت مهلة حظر هذا الشخص.",
+  "errorAccountSuspended": "حسابك متوقف مؤقتًا.",
+  "errorReportLimit": "وصلت إلى حد البلاغات لهذا اليوم. حاول غدًا.",
+  "errorOffline": "لا يوجد اتصال بالخادم. لم تُرسل الرسالة.",
+  "errorOfflineAction": "لا يوجد اتصال بالخادم. حاول بعد قليل.",
+  "helpChip": "مساعدة",
+  "typingIndicator": "{gender, select, male{يكتب…} female{تكتب…} other{جارٍ الكتابة…}}",
+  "@typingIndicator": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "chatIntroText": "{gender, select, female{أنت الآن مع غريبة. لا تشارك اسمك أو رقمك أو مكانك.} other{أنت الآن مع غريب. لا تشارك اسمك أو رقمك أو مكانك.}}",
+  "@chatIntroText": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksCaptionText": "{gender, select, female{يُضاف شكرك إلى وسامها، دون أن يعرف أحد من أنت.} other{يُضاف شكرك إلى وسامه، دون أن يعرف أحد من أنت.}}",
+  "@thanksCaptionText": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  },
+  "thanksSentCaptionText": "{gender, select, female{أُضيف شكرك إلى وسامها. لفتة جميلة منك.} other{أُضيف شكرك إلى وسامه. لفتة جميلة منك.}}",
+  "@thanksSentCaptionText": {
+    "placeholders": {
+      "gender": {
+        "type": "String"
+      }
+    }
+  }
+}

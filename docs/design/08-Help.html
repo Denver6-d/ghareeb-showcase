@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نافذة المساعدة</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E1014}
+a{color:#5BD6C2}a:hover{color:#8FE6D8}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;background:#0E1014;color:#EDEFF3;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;direction:rtl;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;padding:16px;display:flex;flex-direction:column;gap:10px;opacity:0.45">
+<div style="height:56px;border-radius:12px;background:#171A21"></div>
+<div style="align-self:flex-start;width:220px;height:46px;border-radius:18px;background:#1F232C;margin-top:16px"></div>
+<div style="align-self:flex-end;width:250px;height:70px;border-radius:18px;background:#24504A"></div>
+<div style="align-self:flex-start;width:200px;height:46px;border-radius:18px;background:#1F232C"></div>
+</div>
+<div style="position:absolute;inset:0;background:rgba(5,6,8,0.72)"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;box-sizing:border-box;padding:12px 24px 28px;border-radius:28px 28px 0 0;background:#171A21;border-top:1px solid #2A2F3A;display:flex;flex-direction:column;align-items:center">
+<div style="width:44px;height:5px;border-radius:3px;background:#3A404C"></div>
+<div style="margin-top:24px;width:64px;height:64px;border-radius:50%;background:#12211F;display:flex;align-items:center;justify-content:center">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5BD6C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+</div>
+<h1 style="margin:18px 0 0;font-size:22px;line-height:1.45;font-weight:700;text-align:center">يبدو أنك تمر بوقت صعب</h1>
+<p style="margin:8px 0 0;font-size:15px;line-height:1.8;color:#C9CFDA;text-align:center">لست وحدك، ومن حقك أن تجد دعمًا حقيقيًا. التحدث الآن مع شخص مختص قد يساعدك أكثر من أي غريب.</p>
+<a href="#call-help" style="align-self:stretch;margin-top:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:60px;padding:8px 16px;border-radius:16px;background:#5BD6C2;color:#0B1F1C;text-decoration:none">
+<span style="font-size:17px;font-weight:600">اتصل بجهة مساعدة الآن</span>
+<span style="font-size:13px">[رقم خط المساعدة في بلدك]</span>
+</a>
+<a href="#message-someone" style="align-self:stretch;margin-top:10px;display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;border:1px solid #3A404C;color:#EDEFF3;font-size:16px;font-weight:500;text-decoration:none">راسل شخصًا تثق به</a>
+<a href="Chat.dc.html" style="margin-top:6px;display:flex;align-items:center;justify-content:center;height:46px;font-size:15px;color:#A3ABB9;text-decoration:none">العودة إلى المحادثة</a>
+<div style="margin-top:6px;display:flex;align-items:center;gap:8px;font-size:12px;color:#8C94A3">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+<span>هذه الرسالة تظهر لك وحدك، ولا يراها الطرف الآخر.</span>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
