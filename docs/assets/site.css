@@ -1,0 +1,212 @@
+/* The Ghareeb website. Colours follow the app (app/lib/theme/app_theme.dart). System fonts only:
+   nothing is loaded from another site. Logical properties, so the same rules serve Arabic (RTL). */
+
+:root {
+  color-scheme: dark light;
+  --background: #0e1014;
+  --surface: #171a21;
+  --border: #2a2f3a;
+  --text: #edeff3;
+  --muted: #a3abb9;
+  --accent: #5bd6c2;
+  --on-accent: #0b1f1c;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background: #fbfbfc;
+    --surface: #f1f3f6;
+    --border: #d9dde5;
+    --text: #171a21;
+    --muted: #535b6b;
+    --accent: #0f7a6b;
+    --on-accent: #ffffff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", "Noto Naskh Arabic",
+    Tahoma, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+.site-header {
+  border-block-end: 1px solid var(--border);
+}
+
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding-block: 12px;
+}
+
+.brand {
+  color: var(--text);
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  padding-block: 8px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+nav a.language {
+  color: var(--accent);
+}
+
+main {
+  padding-block: 28px 48px;
+}
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.3;
+  margin-block: 0 0.4em;
+}
+
+h2 {
+  font-size: 1.3rem;
+  line-height: 1.4;
+  margin-block: 2em 0.4em;
+  padding-block-start: 0.2em;
+}
+
+h3 {
+  font-size: 1.08rem;
+  margin-block: 1.5em 0.3em;
+}
+
+p,
+ul,
+ol {
+  margin-block: 0 1em;
+}
+
+ul,
+ol {
+  padding-inline-start: 1.4em;
+}
+
+li {
+  margin-block-end: 0.35em;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.15em;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-block: 0 1.2em;
+  font-size: 0.95em;
+}
+
+th,
+td {
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  text-align: start;
+  vertical-align: top;
+}
+
+th {
+  background: var(--surface);
+}
+
+main {
+  overflow-wrap: break-word;
+}
+
+.effective {
+  color: var(--muted);
+}
+
+.summary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px 20px 4px;
+  margin-block: 1.2em 1.6em;
+}
+
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 14px;
+  padding: 12px 22px;
+  margin-block: 0.4em 0.2em;
+}
+
+.button:hover,
+.button:focus-visible {
+  filter: brightness(1.08);
+}
+
+.screens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 1.6em;
+}
+
+.screens img {
+  width: min(200px, 100%);
+  height: auto;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+}
+
+.site-footer {
+  border-block-start: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.site-footer .wrap {
+  padding-block: 18px;
+}
+
+.site-footer p {
+  margin: 0;
+}

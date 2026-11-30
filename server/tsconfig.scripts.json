@@ -1,0 +1,10 @@
+{
+  // Type-checks developer scripts and the test setup with exactly the same strict options as src/.
+  // Only rootDir and include differ, because scripts/ lives outside src/. Never emits.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "noEmit": true
+  },
+  "include": ["scripts", "test", "drizzle.config.ts", "vitest.config.ts"]
+}

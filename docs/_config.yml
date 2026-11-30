@@ -1,0 +1,30 @@
+# GitHub Pages site (Jekyll), served from /docs of the public repository at
+# https://denver6-d.github.io/ghareeb-showcase/
+#
+# The pages: index.md (/), privacy.md (/privacy/), terms.md (/terms/) and the Arabic ones in ar/.
+# The app links to /privacy/, /terms/, /ar/privacy/ and /ar/terms/ (app/lib/legal_pages.dart):
+# these addresses must never change.
+
+title: Ghareeb
+description: Anonymous one-to-one text chat for adults. Android app.
+url: https://denver6-d.github.io
+baseurl: /ghareeb-showcase
+markdown: kramdown
+
+# No theme: the layout and the stylesheet are in this folder (_layouts/, assets/).
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Developer documentation and design files of the repository: not part of the website.
+exclude:
+  - server.md
+  - deploy.md
+  - db-plan.md
+  - release.md
+  - play-store.md
+  - protocol.md
+  - design
+  - screenshots/README.md

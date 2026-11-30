@@ -1,0 +1,11 @@
+{
+  // What `npm run build` compiles into dist/: the server only. Same strict options as
+  // tsconfig.json. Tests and test helpers are left out: they import development-only packages
+  // (vitest, PGlite) that are not installed where the built server runs.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "sourceMap": false
+  },
+  "include": ["src"],
+  "exclude": ["src/**/*.test.ts", "src/**/*.contract.ts", "src/db/testing.ts"]
+}
