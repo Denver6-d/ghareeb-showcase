@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEBUG BUILDS ONLY (this file lives under src/debug).
+     Allows cleartext http:// and ws:// to a development server.
+     Release builds have no network security config and do not permit cleartext. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
